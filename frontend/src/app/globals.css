@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0a0612;
+  --bg-secondary: #110b1f;
+  --bg-card: rgba(17, 11, 31, 0.85);
+  --border: rgba(139, 92, 246, 0.15);
+  --accent: #8b5cf6;
+  --accent-glow: rgba(139, 92, 246, 0.3);
+}
+
+body {
+  background: var(--bg-primary);
+  color: #e5e7eb;
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.glow-purple {
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.1);
+}
+
+.energy-bar {
+  height: 6px; border-radius: 3px;
+  background: rgba(255,255,255,0.1);
+  overflow: hidden;
+}
+
+.energy-fill {
+  height: 100%; border-radius: 3px;
+  background: linear-gradient(90deg, #8b5cf6, #d946ef);
+  transition: width 1s ease-out;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-up { animation: slideUp 0.5s ease-out forwards; }
+
+.lyrics-section {
+  background: rgba(139, 92, 246, 0.05);
+  border-left: 3px solid rgba(139, 92, 246, 0.3);
+  padding: 16px 20px;
+  border-radius: 0 12px 12px 0;
+  margin-bottom: 12px;
+}
+
+.lyrics-section h4 {
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.lyrics-section p {
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-line;
+}

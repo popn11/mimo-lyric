@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.db
+.env
+*.egg-info/
+dist/
+build/
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+.DS_Store
